@@ -1,0 +1,15 @@
+[package]
+name = "iso_review"
+description = """Produces self-contained review inputs for functions and
+modules in a Rust crate, and performs an isolated LLM review of each input."""
+version = "1.0.1"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+
+[dependencies]
+proc-macro2 = { version = "1", features = ["span-locations"] }
+quote = "1"
+serde_json = "1"
+syn = { version = "2", features = ["full", "visit"] }
+ureq = { version = "2", features = ["json"] }
